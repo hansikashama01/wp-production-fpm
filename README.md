@@ -34,4 +34,4 @@ http://SERVER-IP
 - Auto WordPress core copy
 - Production ready
 - Bind mounts
-- Persistent storage
+- Persistent storages
